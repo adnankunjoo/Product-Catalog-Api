@@ -69,3 +69,60 @@ Copy code
     "inStock": true
   }
 ]
+Installation & Setup Instructions
+
+Clone the repository
+
+git clone https://github.com/adnankunjoo/Product-Catalog-Api.git
+cd product-catalog-api
+
+
+Install dependencies
+
+npm install
+
+
+Run the server
+
+npm start
+
+
+Or during development (auto-restart with nodemon):
+
+npm run dev
+
+
+Access the app
+
+API: http://localhost:3000/products, http://localhost:3000/products/categories, http://localhost:3000/products/instock
+
+Frontend: http://localhost:3000/
+
+GitHub Repository Link:
+
+https://github.com/adnankunjoo/Product-Catalog-Api.git
+
+Author Information
+
+Muhammed Adnan K
+
+
+---
+
+## Step 8 — Initialize Git, make commits, push to GitHub
+Run these commands
+
+```bash
+git init
+git add .
+git commit -m "Initial project setup: server, public files, README"
+# Optionally create a remote repo on GitHub and then:
+git remote add origin <your-repo-url>
+git branch -M main
+git push -u origin main
+
+# Make at least one more meaningful commit after any change:
+# e.g., update README or add improvements
+git add .
+git commit -m "Add product data and API endpoints"
+git push
